@@ -70,6 +70,9 @@ git clone https://github.com/rsdk1/ai-llm-evaluation.git
 ## 👩‍💻 Author
 
 **RajaSuma D.K**
+Portfolio : https://rsdk1.github.io/my-portfolio/
+LinkedIn :https://www.linkedin.com/in/rsdk/
+GitHub : https://github.com/rsdk1
 
 QA Automation Engineer | AI Quality Engineering | LLM Testing
 
